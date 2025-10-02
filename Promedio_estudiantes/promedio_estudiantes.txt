@@ -1,0 +1,18 @@
+ fun main() {
+    val notes: Array<Double?> = arrayOfNulls(5)
+    
+    notes[0] = 8.5
+    notes[1] = 7.0
+    notes[2] = 9.2
+    notes[3] = 6.8
+    notes[4] = 10.0
+    
+    var sum: Double = 0.0
+    for(i in notes.indices){
+        sum += notes[i] ?: 0.0
+    }
+    
+    val promedio = sum / notes.size
+    
+    println(promedio)
+}
