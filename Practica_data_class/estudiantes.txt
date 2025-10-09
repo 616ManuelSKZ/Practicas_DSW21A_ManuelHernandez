@@ -1,0 +1,27 @@
+data class Direccion(
+	val Departamento: String,
+    val Municipio: String,
+    val Distrito: String,
+    val Complemento: String,
+)
+
+data class Estudiante(
+    val id: Int,
+	val nombre: String,
+	val carrera: String,
+    val materia: String,
+    val edad: Int,
+    val direccion: Direccion
+)
+
+fun main() {
+    val student1 = Estudiante(
+        1,"Manuel", "Desarrollo de Software", "Movil", 23,
+        Direccion("San Vicente", "Tecoluca", "Desconocido", "Caserio San Cristobal")
+    )
+    val student2 = Estudiante(
+        2,"Jose", "Desarrollo de Software", "Movil", 19,
+        Direccion("La Paz", "Zacatecoluca", "La Paz Sur", "Calle Barrio Bajos")
+    )
+    println(student1)
+}

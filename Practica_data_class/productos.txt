@@ -1,0 +1,26 @@
+data class Producto(
+	val id: Int,
+    val nombre: String,
+    val precio: Double,
+    val marca: String,
+    val stock: Int,
+    val fechaVencimiento: String,
+    val codigoBarra: String?,
+)
+
+fun main(){
+    val product1 = Producto(1, "Cereales", 4.99, "Kelots", 100, "10-09-2027", "4581254596")
+    var product2 = Producto(2, "Gaseosa", 3.00, "Coca-Cola", 150, "10-12-2026", "7845365562")
+    val product3 = Producto(3, "Azucar", 1.99, "Dizucar", 200, "07-02-2027", "")
+    
+    val listProducts = listOf(
+    	Producto(1, "Cereales", 4.99, "Kelots", 100, "10-09-2027", "4581254596"),
+        Producto(2, "Gaseosa", 3.00, "Coca-Cola", 150, "10-12-2026", "7845365562"),
+        Producto(3, "Azucar", 1.99, "Dizucar", 200, "07-02-2027", ""),
+    )
+    
+    val product4 = product3.copy(precio = 2.50)
+    product2.copy(precio = 4.00)
+    println(product2)
+    println(listProducts[1])
+}
